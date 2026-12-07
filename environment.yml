@@ -1,0 +1,20 @@
+name: joppa
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scikit-image
+  - matplotlib
+  - rasterio
+  - geopandas
+  - pyogrio
+  - shapely
+  - pyproj
+  - pdfplumber
+  - openpyxl
+  - jupyterlab
+  - ipykernel
