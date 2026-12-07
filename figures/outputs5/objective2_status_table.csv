@@ -1,0 +1,9 @@
+input,status,what we can show,limit
+PurpleAir PM2.5 (sensor 123409),In hand,"Cleaned and EPA-corrected in notebook 03: time series, seasonal and hour-of-day patterns",One location only; cannot show spatial variation
+TxDOT AADT traffic counts,In hand,Traffic influence map and sensor traffic context (this notebook),"Index of where traffic is dense, not a concentration; counts start in 2025"
+NLCD land cover,In hand,Land cover around the sensor and preserve; change 2014 to 2024 (notebook 04),30 m pixels
+EPA EJScreen maps,In hand (4 map PDFs),"Percentile class at the preserve and around it (PM2.5, PM2.5 EJ index, demographic index, Superfund proximity)","Maps, not data: classes read by eye, no values; percentiles are relative, not concentrations"
+TCEQ regulatory monitors,Not in the folder,Would check the PurpleAir record (optional cell in notebook 03),Without it the sensor is corrected with the EPA formula only
+2023 point emissions,Not in the folder,Would add a point-source layer (section 3),Distance-based only; no wind
+Weather (wind),Not in the folder,Would let sources be weighted by wind direction,Next step
+Spatial PM2.5 exposure model,Not possible yet,Needs several sensors or monitors plus the layers above,Documented as the contingency plan and next step

@@ -1,0 +1,5 @@
+model,n_ash,n_other,note,spatial_AUC,spatial_AUC_fold_min,spatial_AUC_fold_max,blocks,random_split_AUC
+"A: ash vs background, spectral only",27,270,,0.678,0.207,0.75,76,0.693
+"B: ash vs background, spectral + terrain/context",27,270,,0.792,0.096,0.887,76,0.868
+"C: ash vs look-alike trees, spectral only (hard test)",27,14,,0.714,0.5,1.0,11,0.746
+D: same as A but 2016 images,27,270,robustness: does the signal appear in the earlier image pair?,0.7,0.548,0.974,76,0.796

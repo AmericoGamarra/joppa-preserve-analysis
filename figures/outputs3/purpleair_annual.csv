@@ -1,0 +1,6 @@
+time,annual_mean,valid_days,days_in_record,partial_year,complete_enough
+2022,6.02,306,327,True,True
+2023,7.13,364,365,False,True
+2024,6.91,360,366,False,True
+2025,6.45,296,365,False,True
+2026,4.96,298,298,True,True

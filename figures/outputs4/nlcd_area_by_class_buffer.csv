@@ -1,0 +1,17 @@
+code,class,2014,2018,2024
+11,Open water,1.861,1.896,1.881
+21,"Developed, open space",6.027,6.848,7.182
+22,"Developed, low",15.666,16.174,16.303
+23,"Developed, medium",12.097,12.263,12.605
+24,"Developed, high",3.036,3.256,3.656
+31,Barren,2.598,2.545,2.773
+41,Deciduous forest,5.75,6.007,5.824
+42,Evergreen forest,0.404,0.407,0.384
+43,Mixed forest,0.643,0.636,0.609
+52,Shrub/scrub,0.002,0.006,0.004
+71,Grassland/herbaceous,5.225,4.128,3.395
+81,Pasture/hay,4.617,3.844,3.529
+82,Cultivated crops,0.138,0.104,0.039
+90,Woody wetlands,15.612,15.609,15.491
+95,Herbaceous wetlands,2.071,2.023,2.072
+250,250,0.117,0.117,0.117

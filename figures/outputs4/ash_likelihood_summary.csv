@@ -1,0 +1,7 @@
+area,likelihood,km2,pct_of_tree_cover
+3-mile buffer,low,13.83,33.33
+3-mile buffer,medium,13.83,33.33
+3-mile buffer,high,13.83,33.33
+preserve,low,0.22,26.13
+preserve,medium,0.3,34.82
+preserve,high,0.33,39.04

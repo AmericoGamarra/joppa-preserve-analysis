@@ -1,0 +1,5 @@
+file,date,year,season,"bands_used(b,r,nir)",how,median_ndvi,NIR > red,pct_masked
+S2A_MSIL2A_20160505T171302_3mi.tif,20160505,2016,spring,"(1, 3, 4)",band names,0.48,True,14.1
+S2A_MSIL2A_20161012T171302_3mi.tif,20161012,2016,fall,"(1, 3, 4)",band names,0.345,True,20.2
+S2C_MSIL2A_20260503T170851_3mi.tif,20260503,2026,spring,"(1, 3, 4)",band names,0.514,True,16.6
+S2C_MSIL2A_20261017T170311_3mi.tif,20261017,2026,fall,"(1, 3, 4)",band names,0.382,True,16.4

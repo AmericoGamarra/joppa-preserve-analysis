@@ -1,0 +1,7 @@
+feature,ash_median,background_median,AUC_vs_background,look-alike_median,AUC_vs_lookalike
+ndvi_spring,0.478,0.557,0.354,0.564,0.259
+ndvi_fall,0.359,0.412,0.332,0.449,0.214
+ndvi_spring_minus_fall,0.137,0.115,0.587,0.116,0.622
+elevation,118.988,123.821,0.305,117.965,0.561
+slope,2.042,1.421,0.628,1.515,0.656
+woody_frac_90m,0.395,0.673,0.406,0.667,0.361

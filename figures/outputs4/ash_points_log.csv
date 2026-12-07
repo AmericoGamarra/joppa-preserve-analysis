@@ -1,0 +1,7 @@
+,n
+all points in 3-mile buffer,181
+after dropping location error > 50 m,153
+ash points (one per 10 m pixel),69
+look-alike points,42
+ash points inside candidate tree cover,27
+look-alike inside candidate tree cover,14

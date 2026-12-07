@@ -1,0 +1,5 @@
+radius_m,stations,max_AADT,sum_AADT,stations_10k_plus
+250,0,0,0,0
+500,0,0,0,0
+1000,1,4620,4620,0
+2000,5,98159,215173,3
